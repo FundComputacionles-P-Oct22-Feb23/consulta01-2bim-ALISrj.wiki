@@ -1,5 +1,6 @@
 
-![Windowns](https://user-images.githubusercontent.com/115765816/213058827-fce79903-5454-4daf-a0cf-126afa5dec02.png)
+![WIndowns](https://user-images.githubusercontent.com/115765816/213352036-cc35a2ae-3149-4d4a-b428-3eecc9f0bda5.png)
+
 
 REFERENCIAS BIBLIOGRÁFICAS:
 
